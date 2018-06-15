@@ -31,3 +31,5 @@ But when the value of the input value becomes a larger negative number, it still
 ![](https://images2017.cnblogs.com/blog/606386/201711/606386-20171102101447857-1756364198.png)
 
 PReLU：
+PRelU is also a improvement version of relu, it has a small gradient in the negative. So the activation will not dead if the input value comes to negative. This model is slightly better than elu and relu.
+For the PRelu with very small slope alpha, we call it leaky Relu.
