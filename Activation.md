@@ -19,10 +19,12 @@ the 2-type classfication problems.
 
 relu:
 
+f(x)=max(0,x)
 The gradient of relu will never die when the input value is positive, however if the input is negative value, 
-the gradient and output of relu will always be 0. 
+the gradient and output of relu will always be 0. That means this point is dead. 
 The central of relu is not 0.
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Rectifier_and_softplus_functions.svg/495px-Rectifier_and_softplus_functions.svg.png)
+The calculation of relu is simple with fast speed. When applying SGD, the relu can convergent much faster than other models.
 
 elu：
 
